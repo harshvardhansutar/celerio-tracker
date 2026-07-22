@@ -1,0 +1,15 @@
+com\celerio\model\DashboardStats.class
+com\celerio\model\Role.class
+com\celerio\model\Session.class
+com\celerio\model\UserAccount.class
+com\celerio\CelerioApp$ProjectInput.class
+com\celerio\CelerioApp$EntityOption.class
+com\celerio\data\AppRepository.class
+com\celerio\model\Role$1.class
+com\celerio\CelerioApp$UserInput.class
+com\celerio\security\Passwords.class
+com\celerio\CelerioApp$TaskInput.class
+com\celerio\model\Project.class
+com\celerio\CelerioApp.class
+com\celerio\CelerioApp$1.class
+com\celerio\model\TaskItem.class
